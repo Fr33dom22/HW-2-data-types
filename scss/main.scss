@@ -13,33 +13,3 @@ body {
   background: linear-gradient(45deg, #a5a33a, #1d2b85);
   padding: 20px;
 }
-
-h1,
-h2,
-h3 {
-  margin-bottom: 30px;
-}
-
-button {
-  padding: 8px 15px;
-  margin-top: 5px;
-  margin-bottom: 10px;
-  cursor: pointer;
-  border: none;
-  border-radius: 5px;
-  background-color: #511d1d;
-  color: white;
-  font-size: 14px;
-  transition: all 0.3s ease;
-
-  &:hover {
-    background-color: #ff0000;
-    transform: scale(1.05);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-  }
-
-  &:active {
-    transform: scale(0.98);
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-  }
-}
